@@ -92,4 +92,4 @@ A escolha do MobileNetV2 é estratégica para este projeto. Suas **Convolution B
 
 ## 🤝 Contribuições
 
-Sinta-se à vontade para contribuir\! Sugestões para melhorias, como otimização do *Fine-Tuning*, adição de métricas, ou integração com uma API de *deployment* são muito bem-vindas. Abra uma *Issue* ou envie um *Pull Request*.
+Sinta-se à vontade para contribuir\! Sugestões para melhorias, como otimização do *Fine-Tuning*, adição de métricas, ou integração com uma API de *deployment* são muito bem-vindas. Abra uma *Issue* ou envie um *Pull Request*..
